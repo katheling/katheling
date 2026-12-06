@@ -20,7 +20,6 @@
 ### Sobre Mim
 * Cursando **Ciência da Computação** na Universidade Presbiteriana Mackenzie.
 * **Mestre Nacional de Xadrez (MNF):** aplicação de raciocínio lógico, disciplina e visão estratégica em algoritmos e ciência de dados.
-* Pesquisadora em Iniciação Científica no Mackenzie, atuando com **Visão Computacional e IA (Vision Transformers)** aplicada à saúde.
 
 ---
 
