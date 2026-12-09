@@ -20,6 +20,7 @@
 ### Sobre Mim
 * Cursando **Ciência da Computação** na Universidade Presbiteriana Mackenzie.
 * **Mestre Nacional de Xadrez (MNF):** aplicação de raciocínio lógico, disciplina e visão estratégica em algoritmos e ciência de dados.
+* Atuo em um projeto de Iniciação Científica em Visão Computacional e IA aplicada à saúde, usando Python e Vision Transformers (ViT) para classificar a severidade de tumores de estômago a partir de imagens macroscópicas.
 
 ---
 
